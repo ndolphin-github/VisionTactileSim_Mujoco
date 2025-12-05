@@ -166,37 +166,7 @@ The teleoperation system records comprehensive tactile data in CSV format:
 - Press 'R' in teleoperation mode to start/stop recording
 - Data saved to `Teleoperation_sensor_data/session_YYYYMMDD_HHMMSS.csv`
 
-## Reinforcement Learning
 
-The `HexagonPegInHoleRL` environment provides:
-
-**Observation Space (16D):**
-- NPE tactile feedback (6D): Normal forces + contact points
-- Peg pose (7D): Position + quaternion orientation  
-- Peg-to-hole vector (3D): Spatial relationship
-
-**Action Space (7D):**
-- Joint angles (6D): UR5e arm configuration
-- Gripper width (1D): Parallel jaw opening
-
-**Reward Structure:**
-- **Approach phase:** Distance reduction to hole entrance
-- **Alignment phase:** Peg-hole alignment + grasp stability
-- **Insertion phase:** Successful peg insertion
-- **Penalties:** Contact loss, abrupt motion, workspace violations
-
-## Troubleshooting
-
-**IK Solver Fails for Negative Y Coordinates:**
-- Solution: Updated `simple_ik_legacy.py` with angle wrapping for continuous joints
-
-**DIGIT Sensors Show No Contacts:**
-- Check proximity threshold in `gripper_digit_sensor.py`
-- Verify object material properties
-
-**RL Training on CPU Despite Having GPU:**
-- Verify: `torch.cuda.is_available()` returns True
-- Install CUDA-enabled PyTorch from pytorch.org
 
 ## Research Applications
 
