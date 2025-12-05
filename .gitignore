@@ -1,0 +1,89 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# MuJoCo and simulation specific
+*.mjcf~
+*.xml~
+logs/
+models/
+checkpoints/
+wandb/
+runs/
+
+# Data files
+*.csv
+*.pkl
+*.npy
+*.npz
+
+# Video and image files
+*.mp4
+*.avi
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# Teleoperation data (keep structure but ignore actual data)
+Teleoperation_sensor_data/*.csv
+Teleoperation_sensor_data/session_*.csv
+
+# Temporary files
+*.tmp
+*.temp
+*.log
